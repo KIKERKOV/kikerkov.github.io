@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.kikerkov.theboxvr",
+      "sha256_cert_fingerprints": [
+        "46:51:6C:35:2C:E2:5D:91:96:AD:10:91:9F:6E:94:AE:5D:0A:36:C0:E2:77:05:A2:DD:29:91:D2:30:7D:DE:C2"
+      ]
+    }
+  }
+]
